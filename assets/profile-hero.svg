@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title description">
+  <title id="title">Victoria Eshelby. Data. AI. The awkward bits.</title>
+  <desc id="description">An original geometric banner in Today AI Learned's warm paper, ink, cyan and acid lime palette. Connected data points meet an oversized arrow.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#111713" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect x="12" y="12" width="1188" height="508" rx="2" fill="#111713"/>
+  <rect x="2" y="2" width="1184" height="504" fill="#f4f1e8" stroke="#111713" stroke-width="3"/>
+  <path d="M4 4H1184V18H4Z" fill="#c8f135"/>
+  <path d="M4 18H1184V504H4Z" fill="url(#grid)"/>
+  <g fill="#111713" font-family="'Space Grotesk', 'Trebuchet MS', Arial, sans-serif">
+    <text x="52" y="78" font-family="'IBM Plex Mono', Consolas, monospace" font-size="25" font-weight="600" letter-spacing="2">VICTORIA ESHELBY</text>
+    <path d="M52 104H1134" stroke="#111713" stroke-width="2"/>
+    <text x="44" y="244" font-size="146" font-weight="700" letter-spacing="-7">Victoria.</text>
+    <text x="52" y="334" font-size="76" font-weight="700" letter-spacing="-2">Data. AI.</text>
+    <rect x="52" y="358" width="632" height="76" fill="#25b4c5"/>
+    <text x="65" y="415" font-size="57" font-weight="700" letter-spacing="-1">The awkward bits.</text>
+    <text x="54" y="480" font-family="'IBM Plex Mono', Consolas, monospace" font-size="21" font-weight="600" letter-spacing=".5">MAKE IT WORK. MAKE IT MAKE SENSE.</text>
+  </g>
+  <g aria-hidden="true">
+    <path d="M1062 50H1052L1040 66L1052 82H1062M1092 50H1102L1114 66L1102 82H1092" fill="none" stroke="#111713" stroke-width="5"/>
+    <g transform="rotate(8 970 280)">
+      <rect x="850" y="163" width="258" height="250" fill="#111713"/>
+      <rect x="838" y="151" width="258" height="250" fill="#25b4c5" stroke="#111713" stroke-width="3"/>
+    </g>
+    <rect x="784" y="188" width="264" height="246" fill="#111713"/>
+    <path d="M825 238H995M825 308H995M825 378H995M840 223V393M910 223V393M980 223V393" fill="none" stroke="#39443e" stroke-width="2"/>
+    <path d="M840 308L910 238L980 308L910 378Z" fill="none" stroke="#c8f135" stroke-width="3"/>
+    <g fill="#f4f1e8">
+      <circle cx="840" cy="238" r="9"/>
+      <circle cx="910" cy="238" r="9"/>
+      <circle cx="980" cy="238" r="9"/>
+      <circle cx="840" cy="308" r="9"/>
+      <circle cx="980" cy="308" r="9"/>
+      <circle cx="840" cy="378" r="9"/>
+      <circle cx="910" cy="378" r="9"/>
+      <circle cx="980" cy="378" r="9"/>
+    </g>
+    <circle cx="910" cy="308" r="19" fill="#25b4c5"/>
+    <circle cx="1070" cy="400" r="79" fill="#111713"/>
+    <circle cx="1061" cy="391" r="79" fill="#c8f135" stroke="#111713" stroke-width="3"/>
+    <path d="M1034 418L1088 364M1034 364H1088V418" fill="none" stroke="#111713" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+</svg>

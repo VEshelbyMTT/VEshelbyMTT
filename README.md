@@ -1,15 +1,31 @@
+![Victoria Eshelby. Data. AI. The awkward bits.](./assets/profile-hero.svg)
+
 # Victoria Eshelby
 
-I like data work where something does not add up, takes too long, or depends on one person to keep it alive, and I get to be the one who fixes it.
+**I fix the part that doesn't add up.**
 
-I currently work on analytics engineering for Mojang Studios and teach data and AI at Microsoft. Most of that work cannot live in a public repository, so this profile contains the things I can share honestly: teaching demos, learning projects, worked examples, and notes from problems I have tried to solve.
+I work on analytics engineering for Mojang Studios and teach data and AI at Microsoft. I like untangling data, fixing slow processes, and making useful things that do not depend on one person to keep them alive.
 
-## Start here
+Most of my production work stays private. Here you will find the things I can share: teaching demos, learning projects, worked examples, and notes from problems I have tried to solve.
 
-- [Data portfolio](https://veshelbymtt.github.io/data-portfolio/) contains short accounts of my work in telemetry, data science, technical training, and research.
-- [Today AI Learned](https://veshelbymtt.github.io/today-ai-learned/) is where I write down what happened when I used AI on real work, including the awkward parts and the decisions I kept for myself.
-- [Demos](https://github.com/VEshelbyMTT/Demos) contains material from data, AI, analytics, and Databricks teaching.
+## Pick a rabbit hole
 
-My day-to-day tools include Python, SQL, PySpark, Databricks, Microsoft Fabric, and Azure. The tools change. The standard does not: somebody else should be able to understand and use what I build without me in the room, unless they want me there.
+<p align="center">
+  <a href="https://veshelbymtt.github.io/data-portfolio/"><img src="./assets/card-portfolio.svg" alt="Data portfolio: projects, talks and research." width="260"></a>
+  <a href="https://veshelbymtt.github.io/today-ai-learned/"><img src="./assets/card-tail.svg" alt="Today AI Learned: real experiments, human judgement." width="260"></a>
+  <a href="https://github.com/VEshelbyMTT/Demos"><img src="./assets/card-demos.svg" alt="Teaching demos: data and AI, made practical." width="260"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/victoria-eshelby/) · [Portfolio](https://veshelbymtt.github.io/data-portfolio/)
+## How I work
+
+- **Make failure visible.** Trace the data, test the assumptions, and check the awkward cases before somebody relies on the result.
+- **Build for the next person.** Leave examples, checks, and explanations that make the work usable without me in the room.
+- **Keep the judgement human.** Let AI help with implementation. Keep the decisions, and check the evidence.
+
+## Usually within reach
+
+`Python` / `SQL` / `PySpark` / `Databricks` / `Microsoft Fabric` / `Azure`
+
+---
+
+Have a problem that doesn't quite add up? [Find me on LinkedIn](https://www.linkedin.com/in/victoria-eshelby/).
